@@ -1,0 +1,4 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"el usuario deben ingresar a la pagina jqueryui a la opcion de calendario y seleccionar fechas en dicha pagina","yo como usuario deseo reservar una cita en el mes actual","SUCCESS","2025-10-07T11:55:07.4617642-05:00[America/Bogota]","0.0","4.43"
+"el usuario deben ingresar a la pagina jqueryui a la opcion de calendario y seleccionar fechas en dicha pagina","yo como usuario deseo reservar una cita del mes siguiente","SUCCESS","2025-10-07T11:55:14.3244022-05:00[America/Bogota]","0.0","3.41"
+"el usuario deben ingresar a la pagina jqueryui a la opcion de calendario y seleccionar fechas en dicha pagina","yo como usuario deseo validar que el campo fecha esta bloqueado","SUCCESS","2025-10-07T11:55:19.9335368-05:00[America/Bogota]","0.0","3.57"
